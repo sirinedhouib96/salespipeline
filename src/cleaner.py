@@ -35,3 +35,8 @@ class Cleaner:
     @staticmethod
     def validate_non_empty(field):
         return field is not None and field.strip() != ''
+
+    @staticmethod
+    def validate_region(region):
+        regions_valides = ['Nord', 'Sud', 'Est', 'Ouest', 'Centre']
+        return region in regions_valides
